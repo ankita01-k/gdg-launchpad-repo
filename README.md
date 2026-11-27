@@ -5,7 +5,11 @@ A community website concept for GDG RVCE with three pages: **Home**, **Events** 
 **Live demo:** https://gdg-launchpad-repo.vercel.app
 
 ## Screenshots
-Added 4 screenshots 
+Added 4 screenshots including
+ screenshots/home.png
+ screenshots/events.png
+ screenshots/phone.jpeg
+ screenshots/teams.png
 
 ## What is in it
 - **Home:** hero with a click-the-rocket cinematic launch (countdown, dimmed screen, liftoff to orbit), next launch with countdown, upcoming events, latest mission log, the four event types, community links. A "Skip the launch" button is always there.
@@ -16,8 +20,6 @@ Added 4 screenshots
 ## Technologies
 Plain HTML, CSS and JavaScript in a single file, three.js r128 (MIT, from cdnjs) for the 3D scene, Google Fonts: Unbounded and JetBrains Mono (SIL Open Font License). All icons, shapes and sounds are original or generated in code. No backend, no tracking, sample content only.
 
-## Setup
-No build step. Open `index.html` in a browser, or run `npx serve .` in this folder. To deploy, upload the folder to Vercel, Netlify or GitHub Pages.
 
 ## Logo
 The supplied GDG logo is used as given (`assets/gdg-logo.jpg`, embedded in `index.html`), unaltered and with space around it. If the organizers send an updated official file, replace the image in the header.
